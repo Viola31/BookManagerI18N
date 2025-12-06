@@ -1,0 +1,282 @@
+груд. 06, 2025 3:34:34 ПП ua.edu.university.bookmanager.LoggerSetup setup
+INFO: Система логування успішно налаштована. Логи зберігаються у файлі: bookmanager.log
+груд. 06, 2025 3:34:34 ПП ua.edu.university.bookmanager.Main main
+INFO: Запуск програми BookManager.
+груд. 06, 2025 3:34:34 ПП ua.edu.university.bookmanager.DataManager loadBooks
+FINE: Спроба завантажити дані з файлу: books.dat
+груд. 06, 2025 3:34:34 ПП ua.edu.university.bookmanager.DataManager loadBooks
+WARNING: Файл books.dat не знайдено. Повертаю порожній список.
+груд. 06, 2025 3:34:34 ПП ua.edu.university.bookmanager.BookService <init>
+WARNING: Дані з файлу не завантажено. Ініціалізація початкових даних.
+груд. 06, 2025 3:34:34 ПП ua.edu.university.bookmanager.BookService <init>
+INFO: Початкові дані успішно завантажено. Кількість книг: 6
+груд. 06, 2025 3:34:34 ПП ua.edu.university.bookmanager.BookView setLocale
+SEVERE: Помилка завантаження ResourceBundle для локалі: uk
+java.util.MissingResourceException: Can't find bundle for base name location.messages, locale uk
+	at java.base/java.util.ResourceBundle.throwMissingResourceException(ResourceBundle.java:2012)
+	at java.base/java.util.ResourceBundle.getBundleImpl(ResourceBundle.java:1664)
+	at java.base/java.util.ResourceBundle.getBundleImpl(ResourceBundle.java:1574)
+	at java.base/java.util.ResourceBundle.getBundleImpl(ResourceBundle.java:1529)
+	at java.base/java.util.ResourceBundle.getBundle(ResourceBundle.java:921)
+	at ua.edu.university.bookmanager.BookView.setLocale(BookView.java:24)
+	at ua.edu.university.bookmanager.BookView.<init>(BookView.java:18)
+	at ua.edu.university.bookmanager.Main.main(Main.java:18)
+
+груд. 06, 2025 3:38:49 ПП ua.edu.university.bookmanager.LoggerSetup setup
+INFO: Система логування успішно налаштована. Логи зберігаються у файлі: bookmanager.log
+груд. 06, 2025 3:38:50 ПП ua.edu.university.bookmanager.Main main
+INFO: Запуск програми BookManager.
+груд. 06, 2025 3:38:50 ПП ua.edu.university.bookmanager.DataManager loadBooks
+FINE: Спроба завантажити дані з файлу: books.dat
+груд. 06, 2025 3:38:50 ПП ua.edu.university.bookmanager.DataManager loadBooks
+WARNING: Файл books.dat не знайдено. Повертаю порожній список.
+груд. 06, 2025 3:38:50 ПП ua.edu.university.bookmanager.BookService <init>
+WARNING: Дані з файлу не завантажено. Ініціалізація початкових даних.
+груд. 06, 2025 3:38:50 ПП ua.edu.university.bookmanager.BookService <init>
+INFO: Початкові дані успішно завантажено. Кількість книг: 6
+груд. 06, 2025 3:38:50 ПП ua.edu.university.bookmanager.BookView setLocale
+INFO: Встановлено локаль: uk
+груд. 06, 2025 3:38:50 ПП ua.edu.university.bookmanager.BookController <init>
+CONFIG: Контролер ініціалізовано.
+груд. 06, 2025 3:38:50 ПП ua.edu.university.bookmanager.BookController run
+INFO: Запуск головного циклу програми.
+груд. 06, 2025 3:38:50 ПП ua.edu.university.bookmanager.BookService getAllBooks
+FINER: Запит на отримання всіх книг.
+груд. 06, 2025 3:39:51 ПП ua.edu.university.bookmanager.BookView getUserChoice
+WARNING: Введено некоректний вибір меню.
+груд. 06, 2025 3:39:51 ПП ua.edu.university.bookmanager.BookController run
+FINE: Користувач обрав опцію: -1
+груд. 06, 2025 3:39:51 ПП ua.edu.university.bookmanager.BookController run
+WARNING: Введено невірний вибір меню: -1
+груд. 06, 2025 3:39:52 ПП ua.edu.university.bookmanager.BookView getUserChoice
+WARNING: Введено некоректний вибір меню.
+груд. 06, 2025 3:39:52 ПП ua.edu.university.bookmanager.BookController run
+FINE: Користувач обрав опцію: -1
+груд. 06, 2025 3:39:52 ПП ua.edu.university.bookmanager.BookController run
+WARNING: Введено невірний вибір меню: -1
+груд. 06, 2025 3:39:54 ПП ua.edu.university.bookmanager.BookView getUserChoice
+WARNING: Введено некоректний вибір меню.
+груд. 06, 2025 3:39:54 ПП ua.edu.university.bookmanager.BookController run
+FINE: Користувач обрав опцію: -1
+груд. 06, 2025 3:39:54 ПП ua.edu.university.bookmanager.BookController run
+WARNING: Введено невірний вибір меню: -1
+груд. 06, 2025 3:40:02 ПП ua.edu.university.bookmanager.BookController run
+FINE: Користувач обрав опцію: 0
+груд. 06, 2025 3:40:02 ПП ua.edu.university.bookmanager.BookController run
+INFO: Користувач обрав вихід. Зупинка циклу.
+груд. 06, 2025 3:40:02 ПП ua.edu.university.bookmanager.Main main
+INFO: Завершення програми BookManager.
+груд. 06, 2025 3:40:04 ПП ua.edu.university.bookmanager.LoggerSetup setup
+INFO: Система логування успішно налаштована. Логи зберігаються у файлі: bookmanager.log
+груд. 06, 2025 3:40:04 ПП ua.edu.university.bookmanager.Main main
+INFO: Запуск програми BookManager.
+груд. 06, 2025 3:40:04 ПП ua.edu.university.bookmanager.DataManager loadBooks
+FINE: Спроба завантажити дані з файлу: books.dat
+груд. 06, 2025 3:40:04 ПП ua.edu.university.bookmanager.DataManager loadBooks
+WARNING: Файл books.dat не знайдено. Повертаю порожній список.
+груд. 06, 2025 3:40:04 ПП ua.edu.university.bookmanager.BookService <init>
+WARNING: Дані з файлу не завантажено. Ініціалізація початкових даних.
+груд. 06, 2025 3:40:04 ПП ua.edu.university.bookmanager.BookService <init>
+INFO: Початкові дані успішно завантажено. Кількість книг: 6
+груд. 06, 2025 3:40:04 ПП ua.edu.university.bookmanager.BookView setLocale
+INFO: Встановлено локаль: uk
+груд. 06, 2025 3:40:04 ПП ua.edu.university.bookmanager.BookController <init>
+CONFIG: Контролер ініціалізовано.
+груд. 06, 2025 3:40:04 ПП ua.edu.university.bookmanager.BookController run
+INFO: Запуск головного циклу програми.
+груд. 06, 2025 3:40:04 ПП ua.edu.university.bookmanager.BookService getAllBooks
+FINER: Запит на отримання всіх книг.
+груд. 06, 2025 3:41:13 ПП ua.edu.university.bookmanager.BookController run
+FINE: Користувач обрав опцію: 0
+груд. 06, 2025 3:41:13 ПП ua.edu.university.bookmanager.BookController run
+INFO: Користувач обрав вихід. Зупинка циклу.
+груд. 06, 2025 3:41:13 ПП ua.edu.university.bookmanager.Main main
+INFO: Завершення програми BookManager.
+груд. 06, 2025 3:41:40 ПП ua.edu.university.bookmanager.LoggerSetup setup
+INFO: Система логування успішно налаштована. Логи зберігаються у файлі: bookmanager.log
+груд. 06, 2025 3:41:40 ПП ua.edu.university.bookmanager.Main main
+INFO: Запуск програми BookManager.
+груд. 06, 2025 3:41:40 ПП ua.edu.university.bookmanager.DataManager loadBooks
+FINE: Спроба завантажити дані з файлу: books.dat
+груд. 06, 2025 3:41:40 ПП ua.edu.university.bookmanager.DataManager loadBooks
+WARNING: Файл books.dat не знайдено. Повертаю порожній список.
+груд. 06, 2025 3:41:40 ПП ua.edu.university.bookmanager.BookService <init>
+WARNING: Дані з файлу не завантажено. Ініціалізація початкових даних.
+груд. 06, 2025 3:41:40 ПП ua.edu.university.bookmanager.BookService <init>
+INFO: Початкові дані успішно завантажено. Кількість книг: 6
+груд. 06, 2025 3:41:40 ПП ua.edu.university.bookmanager.BookView setLocale
+INFO: Встановлено локаль: uk
+груд. 06, 2025 3:41:40 ПП ua.edu.university.bookmanager.BookController <init>
+CONFIG: Контролер ініціалізовано.
+груд. 06, 2025 3:41:40 ПП ua.edu.university.bookmanager.BookController run
+INFO: Запуск головного циклу програми.
+груд. 06, 2025 3:41:40 ПП ua.edu.university.bookmanager.BookService getAllBooks
+FINER: Запит на отримання всіх книг.
+груд. 06, 2025 3:42:21 ПП ua.edu.university.bookmanager.BookController run
+FINE: Користувач обрав опцію: 7
+груд. 06, 2025 3:42:31 ПП ua.edu.university.bookmanager.BookController changeLanguage
+WARNING: Обрано непідтримувану мову: �en
+груд. 06, 2025 3:49:51 ПП ua.edu.university.bookmanager.BookController run
+FINE: Користувач обрав опцію: 7
+груд. 06, 2025 3:49:57 ПП ua.edu.university.bookmanager.BookView setLocale
+INFO: Встановлено локаль: uk
+груд. 06, 2025 3:49:57 ПП ua.edu.university.bookmanager.BookController changeLanguage
+INFO: Мову інтерфейсу змінено на: uk
+груд. 06, 2025 3:50:01 ПП ua.edu.university.bookmanager.BookController run
+FINE: Користувач обрав опцію: 7
+груд. 06, 2025 3:50:06 ПП ua.edu.university.bookmanager.BookView setLocale
+INFO: Встановлено локаль: en
+груд. 06, 2025 3:50:06 ПП ua.edu.university.bookmanager.BookController changeLanguage
+INFO: Мову інтерфейсу змінено на: en
+груд. 06, 2025 3:50:08 ПП ua.edu.university.bookmanager.BookController run
+FINE: Користувач обрав опцію: 0
+груд. 06, 2025 3:50:08 ПП ua.edu.university.bookmanager.BookController run
+INFO: Користувач обрав вихід. Зупинка циклу.
+груд. 06, 2025 3:50:08 ПП ua.edu.university.bookmanager.Main main
+INFO: Завершення програми BookManager.
+груд. 06, 2025 3:50:11 ПП ua.edu.university.bookmanager.LoggerSetup setup
+INFO: Система логування успішно налаштована. Логи зберігаються у файлі: bookmanager.log
+груд. 06, 2025 3:50:11 ПП ua.edu.university.bookmanager.Main main
+INFO: Запуск програми BookManager.
+груд. 06, 2025 3:50:11 ПП ua.edu.university.bookmanager.DataManager loadBooks
+FINE: Спроба завантажити дані з файлу: books.dat
+груд. 06, 2025 3:50:11 ПП ua.edu.university.bookmanager.DataManager loadBooks
+WARNING: Файл books.dat не знайдено. Повертаю порожній список.
+груд. 06, 2025 3:50:11 ПП ua.edu.university.bookmanager.BookService <init>
+WARNING: Дані з файлу не завантажено. Ініціалізація початкових даних.
+груд. 06, 2025 3:50:11 ПП ua.edu.university.bookmanager.BookService <init>
+INFO: Початкові дані успішно завантажено. Кількість книг: 6
+груд. 06, 2025 3:50:11 ПП ua.edu.university.bookmanager.BookView setLocale
+INFO: Встановлено локаль: uk
+груд. 06, 2025 3:50:11 ПП ua.edu.university.bookmanager.BookController <init>
+CONFIG: Контролер ініціалізовано.
+груд. 06, 2025 3:50:11 ПП ua.edu.university.bookmanager.BookController run
+INFO: Запуск головного циклу програми.
+груд. 06, 2025 3:50:11 ПП ua.edu.university.bookmanager.BookService getAllBooks
+FINER: Запит на отримання всіх книг.
+груд. 06, 2025 3:50:15 ПП ua.edu.university.bookmanager.BookController run
+FINE: Користувач обрав опцію: 7
+груд. 06, 2025 3:50:17 ПП ua.edu.university.bookmanager.BookView setLocale
+INFO: Встановлено локаль: uk
+груд. 06, 2025 3:50:17 ПП ua.edu.university.bookmanager.BookController changeLanguage
+INFO: Мову інтерфейсу змінено на: uk
+груд. 06, 2025 3:52:08 ПП ua.edu.university.bookmanager.BookController run
+FINE: Користувач обрав опцію: 0
+груд. 06, 2025 3:52:08 ПП ua.edu.university.bookmanager.BookController run
+INFO: Користувач обрав вихід. Зупинка циклу.
+груд. 06, 2025 3:52:08 ПП ua.edu.university.bookmanager.Main main
+INFO: Завершення програми BookManager.
+груд. 06, 2025 3:52:10 ПП ua.edu.university.bookmanager.LoggerSetup setup
+INFO: Система логування успішно налаштована. Логи зберігаються у файлі: bookmanager.log
+груд. 06, 2025 3:52:10 ПП ua.edu.university.bookmanager.Main main
+INFO: Запуск програми BookManager.
+груд. 06, 2025 3:52:10 ПП ua.edu.university.bookmanager.DataManager loadBooks
+FINE: Спроба завантажити дані з файлу: books.dat
+груд. 06, 2025 3:52:10 ПП ua.edu.university.bookmanager.DataManager loadBooks
+WARNING: Файл books.dat не знайдено. Повертаю порожній список.
+груд. 06, 2025 3:52:10 ПП ua.edu.university.bookmanager.BookService <init>
+WARNING: Дані з файлу не завантажено. Ініціалізація початкових даних.
+груд. 06, 2025 3:52:10 ПП ua.edu.university.bookmanager.BookService <init>
+INFO: Початкові дані успішно завантажено. Кількість книг: 6
+груд. 06, 2025 3:52:10 ПП ua.edu.university.bookmanager.BookView setLocale
+INFO: Встановлено локаль: uk
+груд. 06, 2025 3:52:10 ПП ua.edu.university.bookmanager.BookController <init>
+CONFIG: Контролер ініціалізовано.
+груд. 06, 2025 3:52:10 ПП ua.edu.university.bookmanager.BookController run
+INFO: Запуск головного циклу програми.
+груд. 06, 2025 3:52:10 ПП ua.edu.university.bookmanager.BookService getAllBooks
+FINER: Запит на отримання всіх книг.
+груд. 06, 2025 3:52:13 ПП ua.edu.university.bookmanager.BookController run
+FINE: Користувач обрав опцію: 7
+груд. 06, 2025 3:52:19 ПП ua.edu.university.bookmanager.BookView setLocale
+INFO: Встановлено локаль: uk
+груд. 06, 2025 3:52:19 ПП ua.edu.university.bookmanager.BookController changeLanguage
+INFO: Мову інтерфейсу змінено на: uk
+груд. 06, 2025 3:52:22 ПП ua.edu.university.bookmanager.BookController run
+FINE: Користувач обрав опцію: 0
+груд. 06, 2025 3:52:22 ПП ua.edu.university.bookmanager.BookController run
+INFO: Користувач обрав вихід. Зупинка циклу.
+груд. 06, 2025 3:52:22 ПП ua.edu.university.bookmanager.Main main
+INFO: Завершення програми BookManager.
+груд. 06, 2025 3:53:02 ПП ua.edu.university.bookmanager.LoggerSetup setup
+INFO: Система логування успішно налаштована. Логи зберігаються у файлі: bookmanager.log
+груд. 06, 2025 3:53:02 ПП ua.edu.university.bookmanager.Main main
+INFO: Запуск програми BookManager.
+груд. 06, 2025 3:53:02 ПП ua.edu.university.bookmanager.DataManager loadBooks
+FINE: Спроба завантажити дані з файлу: books.dat
+груд. 06, 2025 3:53:02 ПП ua.edu.university.bookmanager.DataManager loadBooks
+WARNING: Файл books.dat не знайдено. Повертаю порожній список.
+груд. 06, 2025 3:53:02 ПП ua.edu.university.bookmanager.BookService <init>
+WARNING: Дані з файлу не завантажено. Ініціалізація початкових даних.
+груд. 06, 2025 3:53:02 ПП ua.edu.university.bookmanager.BookService <init>
+INFO: Початкові дані успішно завантажено. Кількість книг: 6
+груд. 06, 2025 3:53:02 ПП ua.edu.university.bookmanager.BookView setLocale
+INFO: Встановлено локаль: uk
+груд. 06, 2025 3:53:02 ПП ua.edu.university.bookmanager.BookController <init>
+CONFIG: Контролер ініціалізовано.
+груд. 06, 2025 3:53:02 ПП ua.edu.university.bookmanager.BookController run
+INFO: Запуск головного циклу програми.
+груд. 06, 2025 3:53:02 ПП ua.edu.university.bookmanager.BookService getAllBooks
+FINER: Запит на отримання всіх книг.
+груд. 06, 2025 3:53:18 ПП ua.edu.university.bookmanager.BookController run
+FINE: Користувач обрав опцію: 7
+груд. 06, 2025 3:53:22 ПП ua.edu.university.bookmanager.BookView setLocale
+INFO: Встановлено локаль: uk
+груд. 06, 2025 3:53:22 ПП ua.edu.university.bookmanager.BookController changeLanguage
+INFO: Мову інтерфейсу змінено на: uk
+груд. 06, 2025 4:02:14 ПП ua.edu.university.bookmanager.BookController run
+FINE: Користувач обрав опцію: 0
+груд. 06, 2025 4:02:14 ПП ua.edu.university.bookmanager.BookController run
+INFO: Користувач обрав вихід. Зупинка циклу.
+груд. 06, 2025 4:02:14 ПП ua.edu.university.bookmanager.Main main
+INFO: Завершення програми BookManager.
+груд. 06, 2025 4:03:01 ПП ua.edu.university.bookmanager.LoggerSetup setup
+INFO: Система логування успішно налаштована. Логи зберігаються у файлі: bookmanager.log
+груд. 06, 2025 4:03:01 ПП ua.edu.university.bookmanager.Main main
+INFO: Запуск програми BookManager.
+груд. 06, 2025 4:03:01 ПП ua.edu.university.bookmanager.DataManager loadBooks
+FINE: Спроба завантажити дані з файлу: books.dat
+груд. 06, 2025 4:03:01 ПП ua.edu.university.bookmanager.DataManager loadBooks
+WARNING: Файл books.dat не знайдено. Повертаю порожній список.
+груд. 06, 2025 4:03:01 ПП ua.edu.university.bookmanager.BookService <init>
+WARNING: Дані з файлу не завантажено. Ініціалізація початкових даних.
+груд. 06, 2025 4:03:01 ПП ua.edu.university.bookmanager.BookService <init>
+INFO: Початкові дані успішно завантажено. Кількість книг: 6
+груд. 06, 2025 4:03:01 ПП ua.edu.university.bookmanager.BookView setLocale
+SEVERE: Помилка завантаження ResourceBundle для локалі: uk
+java.util.MissingResourceException: Can't find bundle for base name location.messages, locale uk
+	at java.base/java.util.ResourceBundle.throwMissingResourceException(ResourceBundle.java:2012)
+	at java.base/java.util.ResourceBundle.getBundleImpl(ResourceBundle.java:1664)
+	at java.base/java.util.ResourceBundle.getBundleImpl(ResourceBundle.java:1574)
+	at java.base/java.util.ResourceBundle.getBundleImpl(ResourceBundle.java:1529)
+	at java.base/java.util.ResourceBundle.getBundle(ResourceBundle.java:921)
+	at ua.edu.university.bookmanager.BookView.setLocale(BookView.java:24)
+	at ua.edu.university.bookmanager.BookView.<init>(BookView.java:18)
+	at ua.edu.university.bookmanager.Main.main(Main.java:18)
+
+груд. 06, 2025 4:03:15 ПП ua.edu.university.bookmanager.LoggerSetup setup
+INFO: Система логування успішно налаштована. Логи зберігаються у файлі: bookmanager.log
+груд. 06, 2025 4:03:15 ПП ua.edu.university.bookmanager.Main main
+INFO: Запуск програми BookManager.
+груд. 06, 2025 4:03:15 ПП ua.edu.university.bookmanager.DataManager loadBooks
+FINE: Спроба завантажити дані з файлу: books.dat
+груд. 06, 2025 4:03:15 ПП ua.edu.university.bookmanager.DataManager loadBooks
+WARNING: Файл books.dat не знайдено. Повертаю порожній список.
+груд. 06, 2025 4:03:15 ПП ua.edu.university.bookmanager.BookService <init>
+WARNING: Дані з файлу не завантажено. Ініціалізація початкових даних.
+груд. 06, 2025 4:03:15 ПП ua.edu.university.bookmanager.BookService <init>
+INFO: Початкові дані успішно завантажено. Кількість книг: 6
+груд. 06, 2025 4:03:15 ПП ua.edu.university.bookmanager.BookView setLocale
+INFO: Встановлено локаль: uk
+груд. 06, 2025 4:03:15 ПП ua.edu.university.bookmanager.BookController <init>
+CONFIG: Контролер ініціалізовано.
+груд. 06, 2025 4:03:15 ПП ua.edu.university.bookmanager.BookController run
+INFO: Запуск головного циклу програми.
+груд. 06, 2025 4:03:15 ПП ua.edu.university.bookmanager.BookService getAllBooks
+FINER: Запит на отримання всіх книг.
+груд. 06, 2025 4:03:18 ПП ua.edu.university.bookmanager.BookController run
+FINE: Користувач обрав опцію: 7
+груд. 06, 2025 4:03:23 ПП ua.edu.university.bookmanager.BookView setLocale
+INFO: Встановлено локаль: uk
+груд. 06, 2025 4:03:23 ПП ua.edu.university.bookmanager.BookController changeLanguage
+INFO: Мову інтерфейсу змінено на: uk
